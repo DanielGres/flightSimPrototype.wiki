@@ -12,6 +12,7 @@ The gravity force can be put as a constant.
 Thrust force is also easy to implement as its value is directly given by user.
 
 Now for the drag and lift force a simple equation is used to determine their magnitude:
+
 `
 float liftForce = 0.5f * speed * speed * liftCoefficient * liftMul;
 float dragForce = 0.5f * speed * speed * dragCoefficient * dragMul;
