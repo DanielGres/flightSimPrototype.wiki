@@ -11,3 +11,4 @@ L.Shift-thrust up
 L.ctrl-thrust down
 
 Space-to shoot (at the green boxes)
+C to switch camera.
