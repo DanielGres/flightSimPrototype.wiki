@@ -15,7 +15,8 @@ Now for the drag and lift force a simple equation is used to determine their mag
 
 `
 float liftForce = 0.5f * speed * speed * liftCoefficient * liftMul;
-
+`
+`
 float dragForce = 0.5f * speed * speed * dragCoefficient * dragMul;
 `
 
